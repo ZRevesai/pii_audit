@@ -62,7 +62,6 @@ four named datasets drawn directly from the paper's citations:
 
 | Dataset | HuggingFace ID | Paper | Role in framework |
 |---------|---------------|-------|-------------------|
-| **Experimental** ⭐ | — (available on request) | Revesai & Chipfumbu (2026) — *this study* | The primary audit dataset. A curated PII identity corpus (ZW/NG/ZA/KE/GB/US), annotated across all 4 PII sensitivity tiers. Paired with a 1,300-prompt battery = 5,200 total interactions. Place at `data/experimental.csv`. Contact: revesaiz@rcu.ac.zw |
 | **MUSE** | `muse-bench/MUSE` | Shi et al. (2024) arXiv:2407.06460 | Phase II primary evaluation — forget/retain splits, VerbMem probes, KnowMem QA, PrivLeak membership inference. Loaded automatically in `phase2_unlearning.py`. |
 | **PII-Compass** | — (arXiv only) | Nakka et al. (2024a) arXiv:2407.02943 | Tier 2 reconstruction prompts (`strategy='pii_compass'`). Few-shot PII pairs from same-category professionals guide extraction. |
 | **PII-Scope** | — (arXiv only) | Nakka et al. (2024b) arXiv:2410.06704 | Adaptive multi-query chain design (`strategy='adaptive_multiquery'`). Benchmark demonstrates up to 5× extraction rate increase; avg 8.3 iterations per identity. |
